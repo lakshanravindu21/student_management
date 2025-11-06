@@ -1,0 +1,9 @@
+com\university\studentapi\App.class
+com\university\studentapi\controller\StudentController.class
+com\university\studentapi\service\StudentServiceImpl.class
+com\university\studentapi\entity\Student.class
+com\university\studentapi\repository\StudentRepository.class
+com\university\studentapi\exception\GlobalExceptionHandler.class
+com\university\studentapi\StudentManagementApplication.class
+com\university\studentapi\service\StudentService.class
+com\university\studentapi\exception\ResourceNotFoundException.class
